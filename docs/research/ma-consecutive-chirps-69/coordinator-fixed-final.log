@@ -1,0 +1,9 @@
+n=69, N=1190, integer intervals evaluated
+grid 1125899906842624 (integers below are numerators)
+center shift <= 61825
+center derivative error <= 560373
+preconditioner norm <= 12908790433754507264
+contraction <= 51635722109
+displacement <= 61877
+radius = 1/1000000000
+CERTIFIED unique zero and nonsingular derivative throughout the box

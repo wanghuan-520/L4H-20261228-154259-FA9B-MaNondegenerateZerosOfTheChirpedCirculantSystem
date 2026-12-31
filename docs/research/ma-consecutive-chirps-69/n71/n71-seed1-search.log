@@ -1,0 +1,2 @@
+n=71: float solution found (trial 0), max|F|=7.49e-15, cond(J)=2.46e+03, 79.4s
+n=71: Krawczyk box radius 1e-09, max|K-x~|=3.084e-12  ->  CERTIFIED: unique exact zero in box  (85.0s)
