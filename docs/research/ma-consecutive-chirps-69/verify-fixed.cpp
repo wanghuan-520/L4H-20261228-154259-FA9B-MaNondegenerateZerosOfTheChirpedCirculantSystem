@@ -173,7 +173,7 @@ std::vector<Complex> read_phases(const std::string& path) {
             "requires a one-dimensional little-endian binary64 array");
     std::size_t digits = 0;
     const int length = std::stoi(header.substr(expected.size()), &digits);
-    require(length > 0 && length <= 1260 && header.substr(expected.size() + digits, 5) == ",), }",
+    require(length > 0 && length <= 1332 && header.substr(expected.size() + digits, 5) == ",), }",
             "invalid or unsupported NPY length");
     std::vector<Complex> phases;
     const WideInterval pi_half = half_pi();

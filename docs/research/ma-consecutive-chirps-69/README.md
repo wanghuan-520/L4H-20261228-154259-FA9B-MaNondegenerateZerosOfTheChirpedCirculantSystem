@@ -1,6 +1,6 @@
-# Ma’s fixed consecutive chirps at orders 69 and 71
+# Ma’s fixed consecutive chirps at orders 69, 71 and 73
 
-At order 71, two additional boxes each contain a nondegenerate zero. See the [order-71 verification](n71/n71-audit.md). A [C++17 integer interval verifier](verify-fixed-note.md) independently checks all three boxes without Arb.
+At order 71, two additional boxes each contain a nondegenerate zero. See the [order-71 verification](n71/n71-audit.md). A [C++17 integer interval verifier](verify-fixed-note.md) independently checks the boxes without Arb. At order 73, both checkers also certify a box with invertible derivative. [Order-73 verification](n73/n73-audit.md)
 
 ## Order 69
 
@@ -47,7 +47,7 @@ The Lean4Human catalogue lists FA9B as unproved and the repository’s full four
 
 The team checked subsequent public work on symmetric unitary bases. BrightBurrow v1.1.0 credits Ma’s consecutive-chirp certification up to 67 and obtains basis constructions by a two-matrix reduction, conference matrices and Hadamard families. The OMA proof PR 161178 claims all dimensions via several basis constructions, including reduced finite contraction checks. Qian’s later all-order basis report uses finite-field and reduced composite certificates. At its pinned commit the certificate tree is untruncated, and the root inventory has no order-69 root. The separate trureturing order-69 endpoint uses a 63-coordinate problem with repeated chirps as detailed in the previous audit. These checked results do not establish the root with consecutive chirps and bijective full derivative. [BrightBurrow v1.1.0](https://doi.org/10.5281/zenodo.25539290) · [OMA PR 161178](https://github.com/lefttosolve2/open-math-agents/pull/161178) · [Qian published report](https://github.com/OpenRSI-Foundation/physics-commons/issues/5987) · [Qian pinned source](https://github.com/QingyunQian/OpenProblemHunter/tree/fd76adb6973654ea47f3289d8e96b0be14c5e463/problems/PC-090296-werner-holevo-all-odd) · [Trureturing order-69 endpoint](https://github.com/the-omega-institute/trureturing/blob/f756fd7a6fd9869b09ad875b9114a42b6a8d663d/D5/S3/Quantum/QuantumChannels/WernerHolevo/Chirped69BasisEndpoint.lean#L158)
 
-The exact quoted `chirped circulant` and archive ID queries returned 5 and 3 combined GitHub issues/PRs respectively. Both fit on one page. The remaining returned items concerned the case n=3, catalogue duplicate references, or other basis and rank objectives. Six additional arXiv queries completed. These literature checks found no earlier certificate for the same fixed system at either order. [Search scope and source](n71/arxiv-search-coverage.md)
+The exact quoted `chirped circulant` and archive ID queries returned 5 and 3 combined GitHub issues/PRs respectively. Both fit on one page. The remaining returned items concerned the case n=3, catalogue duplicate references, or other basis and rank objectives. Six additional arXiv queries completed. These literature checks found no earlier certificate for the same fixed system at orders 69 and 71. [Search scope and source](n71/arxiv-search-coverage.md)
 
 ## Lean verification of the analytic implication
 
