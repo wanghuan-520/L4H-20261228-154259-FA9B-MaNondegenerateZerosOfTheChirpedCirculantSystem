@@ -1,6 +1,6 @@
-# Ma’s fixed consecutive chirps at orders 69, 71 and 73
+# Ma’s fixed consecutive chirps at orders 69, 71, 73 and 75
 
-At order 71, two additional boxes each contain a nondegenerate zero. See the [order-71 verification](n71/n71-audit.md). A [C++17 integer interval verifier](verify-fixed-note.md) independently checks the boxes without Arb. At order 73, both checkers also certify a box with invertible derivative. [Order-73 verification](n73/n73-audit.md)
+At order 71, two additional boxes each contain a nondegenerate zero. See the [order-71 verification](n71/n71-audit.md). A [C++17 integer interval verifier](verify-fixed-note.md) independently checks the boxes without Arb. At order 73, both checkers also certify a box with invertible derivative. [Order-73 verification](n73/n73-audit.md) · [Order-75 verification](n75/n75-audit.md)
 
 ## Order 69
 

@@ -14,6 +14,15 @@
 
 using Int = std::int64_t;
 using Wide = __int128_t;
+constexpr int max_h = 37;
+constexpr int max_length = max_h * (max_h + 1);
+constexpr int max_order = 2 * max_h + 1;
+// Bound dense-array indexing, augmented inversion indexing and the
+// unreduced chirp exponent before performing them with int operands.
+static_assert(2LL * max_length * max_length <= std::numeric_limits<int>::max());
+static_assert(1LL * max_length * max_order <= std::numeric_limits<int>::max());
+static_assert(1LL * (max_order + max_h) * (max_h + 1) *
+                  (max_order - 1) * (max_order - 1) <= std::numeric_limits<int>::max());
 constexpr int scale_bits = 61;
 constexpr int inverse_bits = 40;
 constexpr Int scale = Int{1} << scale_bits;
@@ -173,7 +182,7 @@ std::vector<Complex> read_phases(const std::string& path) {
             "requires a one-dimensional little-endian binary64 array");
     std::size_t digits = 0;
     const int length = std::stoi(header.substr(expected.size()), &digits);
-    require(length > 0 && length <= 1332 && header.substr(expected.size() + digits, 5) == ",), }",
+    require(length > 0 && length <= max_length && header.substr(expected.size() + digits, 5) == ",), }",
             "invalid or unsupported NPY length");
     std::vector<Complex> phases;
     const WideInterval pi_half = half_pi();
