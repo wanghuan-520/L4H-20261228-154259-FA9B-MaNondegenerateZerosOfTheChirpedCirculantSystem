@@ -24,6 +24,4 @@ Reproduce from this directory using Python 3.9.6, NumPy 1.26.4 and python-flint 
 OPENBLAS_NUM_THREADS=1 python ../verify-n69-independent.py n75-neighbor-center.npy
 ```
 
-To regenerate the center, use SciPy 1.13.1 and run `OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python n75-neighbor-start.py` with the order-73 center and Ma’s solver as shipped.
-
 The independent C++ interval checker also verified the same box. [Replay log](coordinator-fixed.log) · [Integer bounds and replay command](verify-fixed-n75-note.md). Original contributions are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
